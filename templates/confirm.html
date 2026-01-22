@@ -50,7 +50,8 @@
         <!-- Raw data hidden just in case -->
         <textarea name="{{ key }}" style="display:none;">{{ value | tojson }}</textarea>
         {% elif key in ["商談内容", "現在の課題・問題点", "競合・マーケット情報"] %}
-        <textarea name="{{ key }}">{{ value }}</textarea>
+        <textarea name="{{ key }}"
+            style="min-height: 300px; resize: vertical; font-size: 16px; line-height: 1.6; padding: 15px;">{{ value }}</textarea>
         {% elif key == "新規営業件名" %}
         <select name="{{ key }}">
             <option value="">(未選択)</option>
